@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T09:23:17.827Z",
-  "generatedAtLabel": "09/12/2026, 06:23 (Brasília)",
+  "generatedAt": "2026-12-10T09:22:44.762Z",
+  "generatedAtLabel": "10/12/2026, 06:22 (Brasília)",
   "causas": [
     {
       "id": "3c91c97d-43e7-813d-bf61-c2bab85ddee7",
@@ -67,6 +67,59 @@
     }
   ],
   "evidencias": [
+    {
+      "id": "3de1c97d-43e7-8115-bea3-da217a79f47b",
+      "achado": "Sazonalidade: pico de cancelamentos pós-Black (jan–abr)",
+      "tipo": "Dado",
+      "citacao": "o período pós-Black... janeiro, fevereiro, março, abril é o período que a gente tá colhendo tudo que vendeu na Black",
+      "evidencia": "O pico de vendas da Black Friday gera pico de cancelamentos nos meses seguintes (jan–abr), período de maior volume para o relacionamento.",
+      "fonteCanal": "Área interna",
+      "forca": "Relato recorrente",
+      "frequencia": "Média",
+      "impacto": "Médio",
+      "status": "Bruto",
+      "causaRaizIds": [],
+      "fonteIds": [
+        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
+      ],
+      "frenteIds": []
+    },
+    {
+      "id": "3de1c97d-43e7-812b-bc27-d2537a8dcb66",
+      "achado": "Medida errada é a causa nº1 de cancelamento da Pneu Store no ML — ~10 a 15 casos/dia só com a Graziella",
+      "tipo": "Dado",
+      "citacao": "10 a 15 casos por dia só de medida errada (a confirmar no verbatim)",
+      "evidencia": "Graziella, responsável exclusiva por reclamações/mediações do Mercado Livre, atende 10–15 casos/dia de medida errada e afirma ser a causa nº1 de cancelamento da Pneu Store no canal. Corrobora o Comitê (marketplaces devolvem 6,89% vs site 2,93%).",
+      "fonteCanal": "Entrevista",
+      "forca": "Relato recorrente",
+      "frequencia": "Alta",
+      "impacto": "Alto",
+      "status": "Bruto",
+      "causaRaizIds": [],
+      "fonteIds": [
+        "https://app.notion.com/p/3de1c97d43e781be8072e11a53256442"
+      ],
+      "frenteIds": [
+        "https://app.notion.com/p/3c91c97d43e78150bf4ff9015195b6a0"
+      ]
+    },
+    {
+      "id": "3de1c97d-43e7-8187-a471-e6c1e09b7079",
+      "achado": "Volume de retenção caiu de ~100 para ~40 tickets/dia",
+      "tipo": "Dado",
+      "citacao": "eram uns 100 tickets por dia... hoje tá bem menor",
+      "evidencia": "Volume total de retenção (todos os motivos) caiu para ~40 tickets/dia, contra ~100/dia até dez/jan, quando eram 3 pessoas no time. Número total, não só medida incorreta. A confirmar no relatório.",
+      "fonteCanal": "Área interna",
+      "forca": "Dado quantitativo",
+      "frequencia": "Alta",
+      "impacto": "Médio",
+      "status": "Bruto",
+      "causaRaizIds": [],
+      "fonteIds": [
+        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
+      ],
+      "frenteIds": []
+    },
     {
       "id": "3ca1c97d-43e7-8128-8de3-c69c56321deb",
       "achado": "Busca por placa via Swing acerta ~99% — caminho que mais acerta a medida",
@@ -413,7 +466,7 @@
       "achado": "O número citado como 'medida errada' inclui Modelo Incorreto — a medida real é ~80% do bucket (1.303, não 1.521)",
       "tipo": "Dado",
       "citacao": null,
-      "evidencia": "A base 'Erro Cliente' do Zendesk contém 2 sub-motivos: Medida Incorreta e Modelo Incorreto. Em 2026 (jun–ago): Medida Incorreta = 1.303 e Modelo Incorreto = 218 (total 1.521). Medida errada é ~80–86% do bucket. Quem cita '1.521' ou o '-30% YoY' como 'compra medida errada' superestima: o número real de 2026 é 1.303, e a queda real da medida foi -24% (não -30%). Reforça a necessidade de separar o motivo na origem. [Ressalva 08/09 — entrevista Jéssica: no bot não há regra para distinguir 'medida' de 'modelo' ('bota o que der') e os campos se confundem. Logo o split de ~80% medida é instável no nível do ticket — parte do que está em 'medida' pode ser 'modelo' e vice-versa. Ver EV do medida×modelo.]",
+      "evidencia": "A base 'Erro Cliente' do Zendesk contém 2 sub-motivos: Medida Incorreta e Modelo Incorreto (produto errado, não medida). Em 2026 (jun–ago): Medida Incorreta = 1.303 e Modelo Incorreto = 218 (total 1.521). Medida errada é ~80–86% do bucket. Quem cita '1.521' ou o '-30% YoY' como 'compra medida errada' superestima: o número real de 2026 é 1.303, e a queda real da medida foi -24% (não -30%). Reforça a necessidade de separar o motivo na origem. [Ressalva 08/09 — entrevista Jéssica: no bot não há regra para distinguir 'medida' de 'modelo' ('bota o que der') e os campos se confundem. Logo o split de ~80% medida é instável no nível do ticket — parte do que está em 'medida' pode ser 'modelo' e vice-versa. Ver EV do medida×modelo.]",
       "fonteCanal": "Zendesk / CIEX",
       "forca": "Dado quantitativo",
       "frequencia": "Alta",
@@ -1520,23 +1573,6 @@
       "frenteIds": []
     },
     {
-      "id": "3de1c97d-43e7-8115-bea3-da217a79f47b",
-      "achado": "Sazonalidade: pico de cancelamentos pós-Black (jan–abr)",
-      "tipo": "Dado",
-      "citacao": "o período pós-Black... janeiro, fevereiro, março, abril é o período que a gente tá colhendo tudo que vendeu na Black",
-      "evidencia": "O pico de vendas da Black Friday gera pico de cancelamentos nos meses seguintes (jan–abr), período de maior volume para o relacionamento.",
-      "fonteCanal": "Área interna",
-      "forca": "Relato recorrente",
-      "frequencia": "Média",
-      "impacto": "Médio",
-      "status": "Bruto",
-      "causaRaizIds": [],
-      "fonteIds": [
-        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
-      ],
-      "frenteIds": []
-    },
-    {
       "id": "3de1c97d-43e7-8125-8cac-f22013aa094e",
       "achado": "Parte dos clientes alega ter sido induzida pelo site na compatibilidade (sugeriu modelo compatível e não encaixou) — a desambiguar",
       "tipo": "Hipótese",
@@ -1576,25 +1612,6 @@
       ],
       "frenteIds": [
         "https://app.notion.com/p/3de1c97d43e781199f1dfd64a3a2629b"
-      ]
-    },
-    {
-      "id": "3de1c97d-43e7-812b-bc27-d2537a8dcb66",
-      "achado": "Medida errada é a causa nº1 de cancelamento da Pneu Store no ML — ~10 a 15 casos/dia só com a Graziella",
-      "tipo": "Dado",
-      "citacao": "10 a 15 casos por dia só de medida errada (a confirmar no verbatim)",
-      "evidencia": "Graziella, responsável exclusiva por reclamações/mediações do Mercado Livre, atende 10–15 casos/dia de medida errada e afirma ser a causa nº1 de cancelamento da Pneu Store no canal. Corrobora o Comitê (marketplaces devolvem 6,89% vs site 2,93%).",
-      "fonteCanal": "Entrevista",
-      "forca": "Relato recorrente",
-      "frequencia": "Alta",
-      "impacto": "Alto",
-      "status": "Bruto",
-      "causaRaizIds": [],
-      "fonteIds": [
-        "https://app.notion.com/p/3de1c97d43e781be8072e11a53256442"
-      ],
-      "frenteIds": [
-        "https://app.notion.com/p/3c91c97d43e78150bf4ff9015195b6a0"
       ]
     },
     {
@@ -1755,23 +1772,6 @@
         "https://app.notion.com/p/3c91c97d43e781c4b26ed757b964d087",
         "https://app.notion.com/p/3c91c97d43e7817eba33ed6d318547bb"
       ],
-      "fonteIds": [
-        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
-      ],
-      "frenteIds": []
-    },
-    {
-      "id": "3de1c97d-43e7-8187-a471-e6c1e09b7079",
-      "achado": "Volume de retenção caiu de ~100 para ~40 tickets/dia",
-      "tipo": "Dado",
-      "citacao": "eram uns 100 tickets por dia... hoje tá bem menor",
-      "evidencia": "Volume total de retenção (todos os motivos) caiu para ~40 tickets/dia, contra ~100/dia até dez/jan, quando eram 3 pessoas no time. Número total, não só medida incorreta. A confirmar no relatório.",
-      "fonteCanal": "Área interna",
-      "forca": "Dado quantitativo",
-      "frequencia": "Alta",
-      "impacto": "Médio",
-      "status": "Bruto",
-      "causaRaizIds": [],
       "fonteIds": [
         "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
       ],
