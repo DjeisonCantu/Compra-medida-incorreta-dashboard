@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T09:22:50.554Z",
-  "generatedAtLabel": "22/12/2026, 06:22 (Brasília)",
+  "generatedAt": "2026-12-23T09:23:16.159Z",
+  "generatedAtLabel": "23/12/2026, 06:23 (Brasília)",
   "causas": [
     {
       "id": "3c91c97d-43e7-813d-bf61-c2bab85ddee7",
@@ -9,7 +9,7 @@
       "hipotese": "A fricção no pós-compra (sem rastreio, cobrança fora do Zendesk, sem alerta de urgência, CPF na abertura) agrava e prolonga a devolução/troca.",
       "leitura": "Alta",
       "status": "Evidência parcial",
-      "nEvidencias": 42
+      "nEvidencias": 41
     },
     {
       "id": "3c91c97d-43e7-814f-a5d5-d84af14ab572",
