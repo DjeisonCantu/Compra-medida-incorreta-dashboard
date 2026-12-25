@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T09:22:46.949Z",
-  "generatedAtLabel": "24/12/2026, 06:22 (Brasília)",
+  "generatedAt": "2026-12-25T09:22:55.938Z",
+  "generatedAtLabel": "25/12/2026, 06:22 (Brasília)",
   "causas": [
     {
       "id": "3c91c97d-43e7-813d-bf61-c2bab85ddee7",
@@ -1930,7 +1930,7 @@
       "status": "Bruto",
       "causaRaizIds": [
         "https://app.notion.com/p/3c91c97d43e781b38fe6cacfaf8d1bcf",
-        "https://app.notion.com/p/3c91c97d43e7817eba33ed6d318547bb"
+        "https://app.notion.com/p/3c91c97d43e781c4b26ed757b964d087"
       ],
       "fonteIds": [
         "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
