@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:24:45.673Z",
-  "generatedAtLabel": "26/12/2026, 06:24 (Brasília)",
+  "generatedAt": "2026-12-27T09:23:51.148Z",
+  "generatedAtLabel": "27/12/2026, 06:23 (Brasília)",
   "causas": [
     {
       "id": "3c91c97d-43e7-813d-bf61-c2bab85ddee7",
@@ -1520,6 +1520,23 @@
       "frenteIds": []
     },
     {
+      "id": "3de1c97d-43e7-8115-bea3-da217a79f47b",
+      "achado": "Sazonalidade: pico de cancelamentos pós-Black (jan–abr)",
+      "tipo": "Dado",
+      "citacao": "o período pós-Black... janeiro, fevereiro, março, abril é o período que a gente tá colhendo tudo que vendeu na Black",
+      "evidencia": "O pico de vendas da Black Friday gera pico de cancelamentos nos meses seguintes (jan–abr), período de maior volume para o relacionamento.",
+      "fonteCanal": "Área interna",
+      "forca": "Relato recorrente",
+      "frequencia": "Média",
+      "impacto": "Médio",
+      "status": "Bruto",
+      "causaRaizIds": [],
+      "fonteIds": [
+        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
+      ],
+      "frenteIds": []
+    },
+    {
       "id": "3de1c97d-43e7-8125-8cac-f22013aa094e",
       "achado": "Parte dos clientes alega ter sido induzida pelo site na compatibilidade (sugeriu modelo compatível e não encaixou) — a desambiguar",
       "tipo": "Hipótese",
@@ -1559,6 +1576,25 @@
       ],
       "frenteIds": [
         "https://app.notion.com/p/3de1c97d43e781199f1dfd64a3a2629b"
+      ]
+    },
+    {
+      "id": "3de1c97d-43e7-812b-bc27-d2537a8dcb66",
+      "achado": "Medida errada é a causa nº1 de cancelamento da Pneu Store no ML — ~10 a 15 casos/dia só com a Graziella",
+      "tipo": "Dado",
+      "citacao": "10 a 15 casos por dia só de medida errada (a confirmar no verbatim)",
+      "evidencia": "Graziella, responsável exclusiva por reclamações/mediações do Mercado Livre, atende 10–15 casos/dia de medida errada e afirma ser a causa nº1 de cancelamento da Pneu Store no canal. Corrobora o Comitê (marketplaces devolvem 6,89% vs site 2,93%).",
+      "fonteCanal": "Entrevista",
+      "forca": "Relato recorrente",
+      "frequencia": "Alta",
+      "impacto": "Alto",
+      "status": "Bruto",
+      "causaRaizIds": [],
+      "fonteIds": [
+        "https://app.notion.com/p/3de1c97d43e781be8072e11a53256442"
+      ],
+      "frenteIds": [
+        "https://app.notion.com/p/3c91c97d43e78150bf4ff9015195b6a0"
       ]
     },
     {
@@ -1698,6 +1734,26 @@
       "status": "Bruto",
       "causaRaizIds": [
         "https://app.notion.com/p/3c91c97d43e7813dbf61c2bab85ddee7"
+      ],
+      "fonteIds": [
+        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
+      ],
+      "frenteIds": []
+    },
+    {
+      "id": "3de1c97d-43e7-8181-838b-c84e31750518",
+      "achado": "Tire Select é percebido pelo cliente como indutor do erro",
+      "tipo": "Dor",
+      "citacao": "fui induzido, foi o próprio site de vocês que indicou a medida errada",
+      "evidencia": "Clientes que compram pela busca guiada (Tire Select) tendem a atribuir o erro ao site. Relato recorrente na retenção; já foi levado antes à Andressa/DNs/devs do Vera para criar alerta na tela.",
+      "fonteCanal": "Área interna",
+      "forca": "Relato recorrente",
+      "frequencia": "Média",
+      "impacto": "Alto",
+      "status": "Bruto",
+      "causaRaizIds": [
+        "https://app.notion.com/p/3c91c97d43e781c4b26ed757b964d087",
+        "https://app.notion.com/p/3c91c97d43e7817eba33ed6d318547bb"
       ],
       "fonteIds": [
         "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
@@ -2907,83 +2963,9 @@
       "frenteIds": [
         "https://app.notion.com/p/3c91c97d43e781bdbe17cea81e45f2bb"
       ]
-    },
-    {
-      "id": "3de1c97d-43e7-8115-bea3-da217a79f47b",
-      "achado": "Sazonalidade: pico de cancelamentos pós-Black (jan–abr)",
-      "tipo": "Dado",
-      "citacao": "o período pós-Black... janeiro, fevereiro, março, abril é o período que a gente tá colhendo tudo que vendeu na Black",
-      "evidencia": "O pico de vendas da Black Friday gera pico de cancelamentos nos meses seguintes (jan–abr), período de maior volume para o relacionamento.",
-      "fonteCanal": "Área interna",
-      "forca": "Relato recorrente",
-      "frequencia": "Média",
-      "impacto": "Médio",
-      "status": "Bruto",
-      "causaRaizIds": [],
-      "fonteIds": [
-        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
-      ],
-      "frenteIds": []
-    },
-    {
-      "id": "3de1c97d-43e7-812b-bc27-d2537a8dcb66",
-      "achado": "Medida errada é a causa nº1 de cancelamento da Pneu Store no ML — ~10 a 15 casos/dia só com a Graziella",
-      "tipo": "Dado",
-      "citacao": "10 a 15 casos por dia só de medida errada (a confirmar no verbatim)",
-      "evidencia": "Graziella, responsável exclusiva por reclamações/mediações do Mercado Livre, atende 10–15 casos/dia de medida errada e afirma ser a causa nº1 de cancelamento da Pneu Store no canal. Corrobora o Comitê (marketplaces devolvem 6,89% vs site 2,93%).",
-      "fonteCanal": "Entrevista",
-      "forca": "Relato recorrente",
-      "frequencia": "Alta",
-      "impacto": "Alto",
-      "status": "Bruto",
-      "causaRaizIds": [],
-      "fonteIds": [
-        "https://app.notion.com/p/3de1c97d43e781be8072e11a53256442"
-      ],
-      "frenteIds": [
-        "https://app.notion.com/p/3c91c97d43e78150bf4ff9015195b6a0"
-      ]
-    },
-    {
-      "id": "3de1c97d-43e7-8181-838b-c84e31750518",
-      "achado": "Tire Select é percebido pelo cliente como indutor do erro",
-      "tipo": "Dor",
-      "citacao": "fui induzido, foi o próprio site de vocês que indicou a medida errada",
-      "evidencia": "Clientes que compram pela busca guiada (Tire Select) tendem a atribuir o erro ao site. Relato recorrente na retenção; já foi levado antes à Andressa/DNs/devs do Vera para criar alerta na tela.",
-      "fonteCanal": "Área interna",
-      "forca": "Relato recorrente",
-      "frequencia": "Média",
-      "impacto": "Alto",
-      "status": "Bruto",
-      "causaRaizIds": [
-        "https://app.notion.com/p/3c91c97d43e781c4b26ed757b964d087",
-        "https://app.notion.com/p/3c91c97d43e7817eba33ed6d318547bb"
-      ],
-      "fonteIds": [
-        "https://app.notion.com/p/3de1c97d43e781e0a7a3dbedf05a2954"
-      ],
-      "frenteIds": []
     }
   ],
   "fontes": [
-    {
-      "id": "3cf1c97d-43e7-815b-8c9e-f7aa3aa10a0b",
-      "fonte": "Relatório GoBots — perguntas/respostas (1º jun–30 ago)",
-      "tipo": "Dashboard / BI",
-      "statusAnalise": "Analisado",
-      "extraido": "Consolidado na fonte 'Pré-venda — Perguntas Mercado Livre + Site (Paulo Victor)': o material do GoBots que o Paulo enviou foi analisado e as evidências (compatibilidade/medida ~25% ML e ~39% site; maioria respondida por bot) já estão registradas lá. Esta linha é a mesma fonte — fechada para não duplicar. Dúvidas frequentes: compatibilidade, garantia, se o pneu é novo.",
-      "link": null,
-      "evidenciasGeradasIds": []
-    },
-    {
-      "id": "3ce1c97d-43e7-818a-a957-f9f49d964843",
-      "fonte": "Prints de reclamações reais (RA) — medida errada",
-      "tipo": "Reclame Aqui",
-      "statusAnalise": "A analisar",
-      "extraido": "Fernanda, Ingrid e Gabriela enviarão 2–3 prints cada de reclamações reais de medida errada no chat da reunião de 01/09. Insumo qualitativo para o banco de evidências.",
-      "link": null,
-      "evidenciasGeradasIds": []
-    },
     {
       "id": "3ca1c97d-43e7-8152-a802-c72943cc1c0f",
       "fonte": "Entrevista em grupo — Canais Críticos / Reclame Aqui (REP-18)",
@@ -3072,6 +3054,15 @@
       ]
     },
     {
+      "id": "3ce1c97d-43e7-818a-a957-f9f49d964843",
+      "fonte": "Prints de reclamações reais (RA) — medida errada",
+      "tipo": "Reclame Aqui",
+      "statusAnalise": "A analisar",
+      "extraido": "Fernanda, Ingrid e Gabriela enviarão 2–3 prints cada de reclamações reais de medida errada no chat da reunião de 01/09. Insumo qualitativo para o banco de evidências.",
+      "link": null,
+      "evidenciasGeradasIds": []
+    },
+    {
       "id": "3ce1c97d-43e7-81c7-b58f-df16df2b5578",
       "fonte": "Comitê de Melhorias Devoluções — Gestão da Qualidade (NAI)",
       "tipo": "Dashboard / BI",
@@ -3089,6 +3080,15 @@
         "https://app.notion.com/p/3dd1c97d43e781f3bb3cc2f15704a9a7",
         "https://app.notion.com/p/3dd1c97d43e781a994d5cac58e38a85f"
       ]
+    },
+    {
+      "id": "3cf1c97d-43e7-815b-8c9e-f7aa3aa10a0b",
+      "fonte": "Relatório GoBots — perguntas/respostas (1º jun–30 ago)",
+      "tipo": "Dashboard / BI",
+      "statusAnalise": "Analisado",
+      "extraido": "Consolidado na fonte 'Pré-venda — Perguntas Mercado Livre + Site (Paulo Victor)': o material do GoBots que o Paulo enviou foi analisado e as evidências (compatibilidade/medida ~25% ML e ~39% site; maioria respondida por bot) já estão registradas lá. Esta linha é a mesma fonte — fechada para não duplicar. Dúvidas frequentes: compatibilidade, garantia, se o pneu é novo.",
+      "link": null,
+      "evidenciasGeradasIds": []
     },
     {
       "id": "3cf1c97d-43e7-81a5-ade3-f8bec95d5adf",
@@ -3442,7 +3442,7 @@
       "evidenciasIds": [
         "https://app.notion.com/p/3ce1c97d43e7818dbb04c1b2a1000c45",
         "https://app.notion.com/p/3cf1c97d43e7817a9accf5bcc70e0b57",
-        "https://app.notion.com/p/3cf1c97d43e7814db32bfd40a137c6f6",
+        "https://app.notion.com/p/3cf1c97d43e781748ab7d8cad73c0779",
         "https://app.notion.com/p/3cf1c97d43e781d0ae8af509e9a7008e",
         "https://app.notion.com/p/3cf1c97d43e781eaa850d3ac318d722e",
         "https://app.notion.com/p/3d11c97d43e781f98758cb95ec6f1afa",
